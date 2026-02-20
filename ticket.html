@@ -1,0 +1,111 @@
+<html>
+    <head>
+        <style>
+            header {
+                background-color: #2e7d32;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+            nav a {
+                color: white;
+                margin: 0 15px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            .hero {
+                background-color: #c8e6c9;
+                padding: 40px;
+                text-align: center;
+            }
+           
+            footer {
+                background-color: #2e7d32;
+                color: white;
+                text-align: center;
+                padding: 10px;
+            }
+            .tickets {
+                max-width: 900px;
+                margin: auto;
+                padding:30px;
+            }
+            .ticket-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+                gap: 20px;
+            }
+            .card {
+                background: white;
+                padding: 20px;
+                border-radius: 12px;
+                text-align: center;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+            .card ul {
+                list-style-type: none;
+                padding: 0;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+        <h1>🐾 Green World Zoo</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="animal.html">Animals</a>
+            <a href="ticket.html">Tickets</a>
+            <a href="contact.html">Contact</a>
+        </nav>                                  
+    </header>
+    <section class="hero">
+        <h1>Zoo Tickets</h1>
+        <p>Choose the best tickets for your visit.</p>
+    </section>
+    <section class="tickets">
+        <div class="ticket-grid">
+            <div class="card">
+                <h3>Adult Tickets</h3>
+                <p>5000 Kyats</p>
+                <ul>
+                    <li>Full zoo access</li>
+                    <li>Animal shows</li>
+                    <li>Zoo Map</li>
+                </ul>
+                <button>Buy Tickets</button>
+
+            </div>
+            <div class="card">
+                <h3>Child Tickets</h3>
+                <p>3000 Kyats</p>
+                <ul>
+                    <li>Full zoo access</li>
+                    <li>Kids play area</li>
+                    <li>Free Sticker</li>
+                </ul>
+                <button>Buy Tickets</button>
+
+            </div>
+            <div class="card">
+                <h3>Family Tickets</h3>
+                <p>10000 Kyats</p>
+                <ul>
+                    <li>2 Adults + 2 Kid</li>
+                    <li>Free parking</li>
+                    <li>Discount at shop</li>
+                </ul>
+                <button>Buy Tickets</button>
+
+            </div>
+        </div>
+
+    </section>
+    
+    
+
+    <footer>
+            <p>2026 Green World Zoo | Created by Helen_HH</p>
+        </footer>
+    </body>
+</html>
